@@ -1,0 +1,47 @@
+Python 3.14.0
+
+individual_01.py | вход: -4; 9
+Ожидалось: 6.50; 6.00
+Получено: 6.50; 6.00
+Результат: OK
+
+individual_01.py | вход: 0; 7
+Ожидалось: 3.50; 0.00
+Получено: 3.50; 0.00
+Результат: OK
+
+individual_01.py | вход: -2.25; -4
+Ожидалось: 3.12; 3.00
+Получено: 3.12; 3.00
+Результат: OK
+
+individual_02.py | вход: 123321
+Ожидалось: 0
+Получено: 0
+Результат: OK
+
+individual_02.py | вход: 100999
+Ожидалось: 26
+Получено: 26
+Результат: OK
+
+individual_02.py | вход: 900005
+Ожидалось: 4
+Получено: 4
+Результат: OK
+
+Точка останова перед вычислением difference, строка 6.
+Вывод стандартного отладчика pdb:
+Breakpoint 1 at .\individual_02.py:6
+> .\individual_02.py(6)<module>()
+-> difference = abs(first_sum - last_sum)
+(Pdb) 1
+(Pdb) 27
+(Pdb) > .\individual_02.py(8)<module>()
+-> print(difference)
+(Pdb) 26
+(Pdb) 26
+The program finished and will be restarted
+> .\individual_02.py(1)<module>()
+-> n = int(input())
+(Pdb) 
