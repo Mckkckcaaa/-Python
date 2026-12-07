@@ -1,1 +1,2 @@
 Третий файл лабораторной работы по Git.
+This change was committed before pulling the remote update.
