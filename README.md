@@ -3,5 +3,6 @@
 1. [Основы Python](python-lab-01/README.md)
 2. [Ветвления и циклы](python-lab-02/README.md)
 3. [Работа со строками](python-lab-03/README.md)
+4. [Списки и кортежи](python-lab-04/README.md)
 
 [Практика по Git](git-lab/README.md)
