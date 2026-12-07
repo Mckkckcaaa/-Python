@@ -1,0 +1,38 @@
+Breakpoint 1 at between_extrema.py:8
+> between_extrema.py(8)<module>()
+-> if item < values[min_index]:
+(Pdb) > between_extrema.py(10)<module>()
+-> if item > values[max_index]:
+(Pdb) > between_extrema.py(7)<module>()
+-> for index, item in enumerate(values):
+(Pdb) (0, 5, 0, 0)
+(Pdb) > between_extrema.py(8)<module>()
+-> if item < values[min_index]:
+(Pdb) > between_extrema.py(9)<module>()
+-> min_index = index
+(Pdb) > between_extrema.py(10)<module>()
+-> if item > values[max_index]:
+(Pdb) > between_extrema.py(7)<module>()
+-> for index, item in enumerate(values):
+(Pdb) (1, 1, 1, 0)
+(Pdb) > between_extrema.py(8)<module>()
+-> if item < values[min_index]:
+(Pdb) > between_extrema.py(10)<module>()
+-> if item > values[max_index]:
+(Pdb) > between_extrema.py(7)<module>()
+-> for index, item in enumerate(values):
+(Pdb) (2, 2, 1, 0)
+(Pdb) > between_extrema.py(8)<module>()
+-> if item < values[min_index]:
+(Pdb) > between_extrema.py(10)<module>()
+-> if item > values[max_index]:
+(Pdb) > between_extrema.py(7)<module>()
+-> for index, item in enumerate(values):
+(Pdb) (3, 5, 1, 0)
+(Pdb) Индекс первого минимума: 1
+Индекс первого максимума: 0
+Положительных между ними: 0
+The program finished and will be restarted
+> between_extrema.py(1)<module>()
+-> if __name__ == "__main__":
+(Pdb)
