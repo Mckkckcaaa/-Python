@@ -1,0 +1,28 @@
+Breakpoint 1 at positive_sum.py:5
+Breakpoint 2 at positive_sum.py:9
+> positive_sum.py(5)<module>()
+-> if number == 0:
+(Pdb) (3, 0)
+(Pdb) > positive_sum.py(9)<module>()
+-> total += number
+(Pdb) (3, 0)
+(Pdb) > positive_sum.py(3)<module>()
+-> while True:
+(Pdb) 3
+(Pdb) > positive_sum.py(5)<module>()
+-> if number == 0:
+(Pdb) (-2, 3)
+(Pdb) > positive_sum.py(7)<module>()
+-> if number < 0:
+(Pdb) -2
+(Pdb) > positive_sum.py(5)<module>()
+-> if number == 0:
+(Pdb) > positive_sum.py(9)<module>()
+-> total += number
+(Pdb) > positive_sum.py(5)<module>()
+-> if number == 0:
+(Pdb) Сумма: 8
+The program finished and will be restarted
+> positive_sum.py(1)<module>()
+-> if __name__ == "__main__":
+(Pdb) 
