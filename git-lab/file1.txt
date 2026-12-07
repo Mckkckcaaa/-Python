@@ -1,1 +1,2 @@
 Первый файл лабораторной работы по Git.
+This change was committed locally and sent with git push.
