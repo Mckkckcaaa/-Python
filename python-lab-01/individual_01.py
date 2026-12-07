@@ -1,12 +1,8 @@
-from math import sqrt
-
-a = float(input())
-b = float(input())
-
-abs_a = abs(a)
-abs_b = abs(b)
-arithmetic_mean = (abs_a + abs_b) / 2
-geometric_mean = sqrt(abs_a * abs_b)
-
-print(f"{arithmetic_mean:.2f}")
-print(f"{geometric_mean:.2f}")
+price_candy = float(input("Введите цену за кг конфет: "))
+price_cookies = float(input("Введите цену за кг печенья: "))
+price_apples = float(input("Введите цену за кг яблок: "))
+x = float(input("Введите массу конфет x: "))
+y = float(input("Введите массу печенья y: "))
+z = float(input("Введите массу яблок z: "))
+total = price_candy * x + price_cookies * y + price_apples * z
+print(f"Общая стоимость: {total:.2f}")
