@@ -1,0 +1,15 @@
+Breakpoint 1 at justify_text.py:19
+> justify_text.py(19)<module>()
+-> parts.append(" " * width)
+(Pdb) (0, 'мыла', 3, ['мама'])
+(Pdb) > justify_text.py(20)<module>()
+-> parts.append(word)
+(Pdb) ['мама', '   ']
+(Pdb) > justify_text.py(19)<module>()
+-> parts.append(" " * width)
+(Pdb) (1, 'раму', 2, ['мама', '   ', 'мыла'])
+(Pdb) мама   мыла  раму
+The program finished and will be restarted
+> justify_text.py(1)<module>()
+-> if __name__ == "__main__":
+(Pdb)
